@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resource xmlns="http://www.wxwidgets.org/wxxrc" version="2.5.3.0">
+  <object class="wxFrame" name="MainFrame">
+    <title>Canadian Experience</title>
+    <pos>50,50</pos>
+    <size>1000,800</size>
+    <object class="wxMenuBar" name="MenuBar">
+      <object class="wxMenu" name="FileMenu">
+        <label>&amp;File</label>
+        <object class="wxMenuItem" name="wxID_EXIT">
+          <label>E&amp;xit\tAlt-X</label>
+          <help>Exit the Application</help>
+        </object>
+      </object>
+      <object class="wxMenu" name="EditMenu">
+        <label>&amp;Edit</label>
+        <object class="wxMenuItem" name="EditMove">
+          <label>&amp;Move</label>
+          <checkable>1</checkable>
+        </object>
+        <object class="wxMenuItem" name="EditRotate">
+          <label>&amp;Rotate</label>
+          <checkable>1</checkable>
+        </object>
+        <object class="separator"/>
+        <object class="wxMenuItem" name="EditTimelineProperties">
+          <label>&amp;Timeline Properties...</label>
+        </object>
+        <object class="separator"/>
+        <object class="wxMenuItem" name="EditSetKeyframe">
+          <label>&amp;Set Keyframe</label>
+        </object>
+        <object class="wxMenuItem" name="EditDeleteKeyframe">
+          <label>&amp;Delete Keyframe</label>
+        </object>
+      </object>
+      <object class="wxMenu" name="HelpMenu">
+        <label>&amp;Help</label>
+        <object class="wxMenuItem" name="wxID_ABOUT">
+          <label>&amp;About\tF1</label>
+          <help>About the Application</help>
+        </object>
+      </object>
+    </object>
+    <object class="wxToolBar" name="Toolbar">
+      <bitmapsize>32,32</bitmapsize>
+      <object class="tool" name="EditMove">
+        <label>Move</label>
+        <bitmap>move32.png</bitmap>
+        <kind>wxITEM_CHECK</kind>
+      </object>
+      <object class="tool" name="EditRotate">
+        <label>Rotate</label>
+        <bitmap>rotate32.png</bitmap>
+        <kind>wxITEM_CHECK</kind>
+      </object>
+      <object class="separator"/>
+      <object class="tool" name="EditSetKeyframe">
+        <label>Set Keyframe</label>
+        <bitmap>record32.png</bitmap>
+      </object>
+      <object class="tool" name="EditDeleteKeyframe">
+        <label>Delete Keyframe</label>
+        <bitmap>delete32.png</bitmap>
+      </object>
+    </object>
+    <object class="wxStatusBar" name="StatusBar"/>
+  </object>
+  <object class="wxDialog" name="AboutDialog">
+    <title>About Canadian Experience</title>
+    <object class="wxBoxSizer">
+      <orient>wxVERTICAL</orient>
+      <object class="sizeritem">
+        <flag>wxALIGN_CENTER|wxALL</flag>
+        <border>10</border>
+        <object class="wxStaticBitmap" name="AboutImage">
+          <bitmap>about-image.jpg</bitmap>
+        </object>
+      </object>
+      <object class="sizeritem">
+        <flag>wxALIGN_CENTER|wxALL</flag>
+        <border>10</border>
+        <object class="wxStaticText" name="AboutText">
+          <label>The Canadian Experience!</label>
+        </object>
+      </object>
+      <object class="sizeritem">
+        <flag>wxALIGN_CENTER|wxALL</flag>
+        <border>10</border>
+        <object class="wxButton" name="wxID_OK">
+          <label>Ok</label>
+        </object>
+      </object>
+    </object>
+  </object>
+  <object class="wxDialog" name="TimelineDlg">
+    <title>Timeline Properties</title>
+    <object class="wxBoxSizer">
+      <orient>wxVERTICAL</orient>
+      <object class="sizeritem">
+        <flag>wxALL|wxEXPAND</flag>
+        <border>10</border>
+        <object class="wxFlexGridSizer">
+          <cols>2</cols>
+          <vgap>8</vgap>
+          <hgap>8</hgap>
+          <object class="sizeritem">
+            <flag>wxALIGN_CENTER_VERTICAL|wxALIGN_RIGHT</flag>
+            <object class="wxStaticText" name="TimelineDlgLabelNumFrames">
+              <label>Number of Frames:</label>
+            </object>
+          </object>
+          <object class="sizeritem">
+            <flag>wxALIGN_CENTER_VERTICAL|wxEXPAND</flag>
+            <object class="wxTextCtrl" name="TimelineDlgNumFrames"/>
+          </object>
+          <object class="sizeritem">
+            <flag>wxALIGN_CENTER_VERTICAL|wxALIGN_RIGHT</flag>
+            <object class="wxStaticText" name="TimelineDlgLabelFrameRate">
+              <label>Frame Rate:</label>
+            </object>
+          </object>
+          <object class="sizeritem">
+            <flag>wxALIGN_CENTER_VERTICAL|wxEXPAND</flag>
+            <object class="wxTextCtrl" name="TimelineDlgFrameRate"/>
+          </object>
+        </object>
+      </object>
+      <object class="sizeritem">
+        <flag>wxALIGN_CENTER|wxALL</flag>
+        <border>10</border>
+        <object class="wxBoxSizer">
+          <orient>wxHORIZONTAL</orient>
+          <object class="sizeritem">
+            <flag>wxALL</flag>
+            <border>5</border>
+            <object class="wxButton" name="wxID_OK">
+              <label>OK</label>
+            </object>
+          </object>
+          <object class="sizeritem">
+            <flag>wxALL</flag>
+            <border>5</border>
+            <object class="wxButton" name="wxID_CANCEL">
+              <label>Cancel</label>
+            </object>
+          </object>
+        </object>
+      </object>
+    </object>
+  </object>
+</resource>
